@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:id="@+id/balance"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="GH₵ 0.00"
+        android:textSize="32sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/status"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Starting..."
+        android:paddingBottom="12dp" />
+
+    <LinearLayout
+        android:id="@+id/mintBox"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:visibility="gone"
+        android:paddingBottom="12dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Banker: create new money"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/mintTo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Roommate's wallet address"
+            android:inputType="textMultiLine" />
+
+        <EditText
+            android:id="@+id/mintAmount"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Amount to create in GH₵"
+            android:inputType="numberDecimal" />
+
+        <Button
+            android:id="@+id/mintButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Mint money" />
+    </LinearLayout>
+
+    <Button
+        android:id="@+id/copyAddress"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Copy my wallet address" />
+
+    <EditText
+        android:id="@+id/toAddress"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Paste roommate's wallet address"
+        android:inputType="textMultiLine" />
+
+    <EditText
+        android:id="@+id/amount"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Amount in GH₵, e.g. 25.50"
+        android:inputType="numberDecimal" />
+
+    <Button
+        android:id="@+id/send"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Send" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="History"
+        android:paddingTop="16dp"
+        android:textStyle="bold" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <TextView
+            android:id="@+id/history"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+    </ScrollView>
+</LinearLayout>
